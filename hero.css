@@ -116,7 +116,12 @@
 }
 
 @media(max-width:768px){
-
+  .nav{ 
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.9); 
+  }
 
 .nav-container{
     position: unset;
@@ -133,6 +138,10 @@
     color: black;
     border: 2px solid white;
 }
+.cta a{
+     padding: 8px 12px;
+    font-size: 12px;
+}
 
 
 .cta{
@@ -143,12 +152,14 @@
     color: black;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     padding: 0;
-    font-size: 10px;
+    font-size: 12px;
     border-radius: 2px;
     
 
 }
 .service-container{
+     flex-direction: column;      /* ei line joruri! */
+    align-items: center;
     font-size: 14px;
 }
 .service-one{
