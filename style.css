@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url(imagemain.jpg) center/cover no-repeat;
+}
+
+/* Navbar sticky */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.85);
+}
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.navlogo h2 {
+    color: white;
+    padding: 20px;
+    letter-spacing: 5px;
+    cursor: pointer;
+}
+.navlogo h2:hover {
+    color: #ff038f;
+}
+
+/* Nav links */
+.nav-link > ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav-link a {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 17px;
+    text-decoration: none;
+    color: #ff038f;
+}
+.nav-link a:hover {
+    text-decoration: underline;
+    text-decoration-color: #ff038f;
+    transition: 0.25s ease;
+}
+
+/* CTA button */
+.cta a {
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 10px;
+    letter-spacing: 1px;
+}
+.cta a:hover {
+    background-color: #ff038f;
+    color: black;
+    border: 2px solid white;
+}
+
+/* Dropdown */
+.drop-down {
+    position: relative;
+}
+.drop-down-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background-color: white;
+    padding: 10px;
+    list-style: none;
+    min-width: 160px;
+    border-radius: 8px;
+}
+.drop-down-menu li {
+    padding: 6px 0;
+}
+.drop-down-menu a {
+    color: black;
+}
+.drop-down:hover .drop-down-menu {
+    display: block;
+}
